@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>AppleAntiAliasingThreshold</key>
+    <integer>1</integer>
+    <key>AppleFontSmoothing</key>
+    <integer>1</integer>
+    <key>ApplePressAndHoldEnabled</key>
+    <false/>
+    <key>AppleScrollAnimationEnabled</key>
+    <false/>
+    <key>AppleSmoothFixedFontsSizeThreshold</key>
+    <integer>1</integer>
+    <key>AnsiiColorPalette</key>
+    <dict>
+        <key>Ansi 0 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.0</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.0</real>
+            <key>Red Component</key>
+            <real>0.0</real>
+        </dict>
+        <key>Ansi 1 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.14901960784313725</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.0</real>
+            <key>Red Component</key>
+            <real>0.89803921568627454</real>
+        </dict>
+        <key>Ansi 2 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.20392156862745098</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.8784313725490196</real>
+            <key>Red Component</key>
+            <real>0.32156862745098042</real>
+        </dict>
+        <key>Ansi 3 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.0</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.83529411764705885</real>
+            <key>Red Component</key>
+            <real>0.9882352941176471</real>
+        </dict>
+        <key>Ansi 4 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.96862745098039216</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.54117647058823526</real>
+            <key>Red Component</key>
+            <real>0.28235294117647058</real>
+        </dict>
+        <key>Ansi 5 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.56470588235294117</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.0</real>
+            <key>Red Component</key>
+            <real>0.90196078431372551</real>
+        </dict>
+        <key>Ansi 6 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.83921568627450982</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.94117647058823528</real>
+            <key>Red Component</key>
+            <real>0.56078431372549022</real>
+        </dict>
+        <key>Ansi 7 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.92156862745098034</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.92156862745098034</real>
+            <key>Red Component</key>
+            <real>0.92156862745098034</real>
+        </dict>
+        <key>Ansi 8 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.25098039215686274</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.25098039215686274</real>
+            <key>Red Component</key>
+            <real>0.25098039215686274</real>
+        </dict>
+        <key>Ansi 9 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.14901960784313725</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.0</real>
+            <key>Red Component</key>
+            <real>1</real>
+        </dict>
+        <key>Ansi 10 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.33333333333333331</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>1</real>
+            <key>Red Component</key>
+            <real>0.49019607843137253</real>
+        </dict>
+        <key>Ansi 11 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.0</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>1</real>
+            <key>Red Component</key>
+            <real>1</real>
+        </dict>
+        <key>Ansi 12 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>1</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.68235294117647061</real>
+            <key>Red Component</key>
+            <real>0.42352941176470588</real>
+        </dict>
+        <key>Ansi 13 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.80784313725490198</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.0</real>
+            <key>Red Component</key>
+            <real>1</real>
+        </dict>
+        <key>Ansi 14 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>1</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>1</real>
+            <key>Red Component</key>
+            <real>0.70980392156862748</real>
+        </dict>
+        <key>Ansi 15 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>1</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>1</real>
+            <key>Red Component</key>
+            <real>1</real>
+        </dict>
+        <key>Ansi 16 Color</key>
+        <dict>
+            <key>Alpha Component</key>
+            <real>1</real>
+            <key>Blue Component</key>
+            <real>0.31372549019607843</real>
+            <key>Color Space</key>
+            <string>calibrated RGB</string>
+            <key>Green Component</key>
+            <real>0.56470588235294117</real>
+            <key>Red Component</key>
+            <real>0.90196078431372551</real>
+        </dict>
+    </dict>
+    <key>Background Color</key>
+    <dict>
+        <key>Alpha Component</key>
+        <real>1</real>
+        <key>Blue Component</key>
+        <real>0.14117647058823529</real>
+        <key>Color Space</key>
+        <string>calibrated RGB</string>
+        <key>Green Component</key>
+        <real>0.11764705882352941</real>
+        <key>Red Component</key>
+        <real>0.10588235294117647</real>
+    </dict>
+    <key>Bold Color</key>
+    <dict>
+        <key>Alpha Component</key>
+        <real>1</real>
+        <key>Blue Component</key>
+        <real>0.92156862745098034</real>
+        <key>Color Space</key>
+        <string>calibrated RGB</string>
+        <key>Green Component</key>
+        <real>0.92156862745098034</real>
+        <key>Red Component</key>
+        <real>0.92156862745098034</real>
+    </dict>
+    <key>BookmarkOptions</key>
+    <dict>
+        <key>title</key>
+        <string></string>
+        <key>command</key>
+        <string></string>
+        <key>workingDirectory</key>
+        <string></string>
+        <key>tags</key>
+        <array/>
+    </dict>
+    <key>Character Encoding</key>
+    <integer>4</integer>
+    <key>Close Sessions On End</key>
+    <true/>
+    <key>Cursor Color</key>
+    <dict>
+        <key>Alpha Component</key>
+        <real>1</real>
+        <key>Blue Component</key>
+        <real>0.59607843137254901</real>
+        <key>Color Space</key>
+        <string>calibrated RGB</string>
+        <key>Green Component</key>
+        <real>0.75686274509803919</real>
+        <key>Red Component</key>
+        <real>0.65882352941176471</real>
+    </dict>
+    <key>Cursor Type</key>
+    <integer>0</integer>
+    <key>DimmingAmount</key>
+    <real>0.30000000000000004</real>
+    <key>Display Profile</key>
+    <string>Default</string>
+    <key>Flashing Bell</key>
+    <false/>
+    <key>Font</key>
+    <dict>
+        <key>Font Name</key>
+        <string>JetBrainsMono-RegularNerdFontCompleteM-Regular</string>
+        <key>FontSize</key>
+        <integer>14</integer>
+    </dict>
+    <key>Foreground Color</key>
+    <dict>
+        <key>Alpha Component</key>
+        <real>1</real>
+        <key>Blue Component</key>
+        <real>0.92156862745098034</real>
+        <key>Color Space</key>
+        <string>calibrated RGB</string>
+        <key>Green Component</key>
+        <real>0.92156862745098034</real>
+        <key>Red Component</key>
+        <real>0.92156862745098034</real>
+    </dict>
+    <key>Initial Text</key>
+    <string></string>
+    <key>Initial UseBuiltinShell</key>
+    <true/>
+    <key>Left Option Key Sends Escape</key>
+    <true/>
+    <key>Minimum Contrast</key>
+    <integer>0</integer>
+    <key>Mouse Reporting</key>
+    <true/>
+    <key>Name</key>
+    <string>One Dark</string>
+    <key>Non-ASCII Anti-Aliasing</key>
+    <true/>
+    <key>Non-ASCII Font</key>
+    <dict>
+        <key>Font Name</key>
+        <string>JetBrainsMono-RegularNerdFontCompleteM-Regular</string>
+        <key>FontSize</key>
+        <integer>14</integer>
+    </dict>
+    <key>Prompt Before Closing 2</key>
+    <false/>
+    <key>Right Option Key Sends Escape</key>
+    <false/>
+    <key>Selection Color</key>
+    <dict>
+        <key>Alpha Component</key>
+        <real>1</real>
+        <key>Blue Component</key>
+        <real>0.34509803921568627</real>
+        <key>Color Space</key>
+        <string>calibrated RGB</string>
+        <key>Green Component</key>
+        <real>0.29803921568627451</real>
+        <key>Red Component</key>
+        <real>0.27058823529411763</real>
+    </dict>
+    <key>Send Characters When Done</key>
+    <true/>
+    <key>Session ClosesuppressesConfirmation</key>
+    <false/>
+    <key>Silence Bell</key>
+    <false/>
+    <key>Smart Cursor Color</key>
+    <true/>
+    <key>Sync Title</key>
+    <false/>
+    <key>Terminal type</key>
+    <string>xterm-256color</string>
+    <key>Transparency</key>
+    <real>0.10000000000000001</real>
+    <key>Transparent Window Border</key>
+    <false/>
+    <key>Use Builtin Powerline Glyphs</key>
+    <true/>
+    <key>Use Tab Color</key>
+    <false/>
+    <key>Visual Bell</key>
+    <false/>
+    <key>Window Type</key>
+    <integer>0</integer>
+</dict>
+</plist>
